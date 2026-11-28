@@ -1,0 +1,44 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Users collection
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated();
+      allow update, delete: if isOwner(userId);
+    }
+
+    // Hopitaux collection
+    match /hopitaux/{hospitalId} {
+      allow read: if true;
+      allow create: if isAuthenticated();
+      allow update: if isAuthenticated();
+    }
+
+    // Demandes collection
+    match /demandes/{demandeId} {
+      allow read: if isAuthenticated();
+      allow create, update, delete: if isAuthenticated();
+    }
+
+    // Rendezvous collection
+    match /rendezvous/{rdvId} {
+      allow read, write: if isAuthenticated();
+    }
+
+    // Stock collection
+    match /stock/{stockId} {
+      allow read, write: if isAuthenticated();
+    }
+  }
+}

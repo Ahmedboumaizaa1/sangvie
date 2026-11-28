@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "884222821124",
+    "project_id": "sangvie-85cfa",
+    "storage_bucket": "sangvie-85cfa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884222821124:android:aa125caeff79bbb84bc651",
+        "android_client_info": {
+          "package_name": "com.example.sangvie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBytQogAASqedJ3lUdmJJHr8FAuccdlpbk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

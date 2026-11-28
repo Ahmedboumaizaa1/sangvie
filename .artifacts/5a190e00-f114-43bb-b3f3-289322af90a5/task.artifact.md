@@ -1,0 +1,8 @@
+- [x] Create core utility classes (`BloodCompatibilityUtil`, `DonationEligibilityUtil`)
+- [x] Implement Authentication layouts and activities (`LoginActivity`, `RegisterDonneurActivity`, `RegisterHopitalActivity`)
+- [x] Implement Donor Dashboard & Request browsing (`DonneurDashboardActivity`)
+- [x] Implement Hospital Dashboard & Blood Stock management (`HopitalDashboardActivity`)
+- [x] Implement Administrator Dashboard (`AdminDashboardActivity`)
+- [x] Implement AI Blood Donation Assistant (`AiChatActivity`)
+- [x] Update AndroidManifest.xml with all activities and permissions
+- [x] Verify build and test integration
